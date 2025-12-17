@@ -1,0 +1,33 @@
+{
+  "appgroup_id": "6942e340c27967c8067b6b1c",
+  "appgroup_name": "Einfache Datenerfassung",
+  "apps": {
+    "datenerfassung": {
+      "app_id": "6942e3360b9ec6ba8501889b",
+      "name": "Datenerfassung",
+      "controls": {
+        "feld_eins": {
+          "identifier": "feld_eins",
+          "label": "Feld 1",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        },
+        "feld_zwei": {
+          "identifier": "feld_zwei",
+          "label": "Feld 2",
+          "type": "string",
+          "subtype": "text",
+          "fulltype": "string/text",
+          "description": "A string value not longer than 4000 characters (or `null`)."
+        }
+      }
+    }
+  },
+  "metadata": {
+    "apps_list": [
+      "Datenerfassung"
+    ]
+  }
+}
